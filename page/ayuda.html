@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Centro de Ayuda y Contacto</title>
+</head>
+<body bgcolor="#f4f4f4"> 
+    <header>
+          <table width="100%" bgcolor="#f4f4f4" cellpadding="5" border="0" cellspacing="0">
+            <tr>
+                <td width="5%" align="center">
+                    <a href="../index.html">
+                        <img src="../dist/imagen/IMG_3720.jpeg" width="80" alt="logo" border="0">
+                    </a>
+                </td>
+                <td width="45%">
+                    <font face="times new roman" size="5">
+                        <strong>CENTRO DE AYUDA JEXVORT</strong> 
+                    </font>
+                </td>
+        </table>   
+    </header>
+    <hr>
+    <main>
+        <!-- Sección 1: Canales de atención rápidos -->
+        <section>
+            <h2>Vías de Contacto Directo</h2>
+            <ul>
+                <li><strong>Teléfono:</strong> +51 999 888 777</li>
+                <li><strong>Correo Electrónico:</strong> <a href="mailto:jexvortjeans23@gmail.com">jexvortjeans23@gmail.com</a></li>
+                <li><strong>Horario de atención:</strong> Lunes a Viernes de 9:00 AM a 6:00 PM</li>
+            </ul>
+        </section>
+        <hr>
+        <!-- Sección 2: Formulario de Mensaje -->
+        <section>
+            <h2>Envíanos un mensaje</h2>
+            <p>Si prefieres, déjanos tus datos y te responderemos lo antes posible:</p>          
+            <form action="#" method="POST">
+                <p>
+                    <label for="nombre">Nombre completo:</label><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>             
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="correo" required>
+                </p>              
+                <p>
+                    <label for="motivo">¿En qué podemos ayudarte?</label><br>
+                    <select id="motivo" name="motivo">
+                        <option value="duda">Duda sobre un producto/servicio</option>
+                        <option value="reclamo">Reclamo o sugerencia</option>
+                        <option value="soporte">Soporte técnico</option>
+                        <option value="otro">Otro motivo</option>
+                    </select>
+                </p>               
+                <p>
+                    <label for="mensaje">Escribe tu mensaje aquí:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="6" cols="40" required></textarea>
+                </p>               
+                <p>
+                    <input type="submit" value="Enviar Mensaje">
+                </p>
+            </form>
+        </section>
+        <hr>
+        <!-- Sección 3: Ubicación y Mapa -->
+        <section>
+            <h2>Nuestra Ubicación</h2>
+            <p><strong>Dirección física:</strong> Av. Bausate y Meza 1532, La Victoria 15018</p>
+            <p>Aquí puedes vernos en el mapa:</p>
+            
+            <!-- Código del mapa (puedes reemplazar el "src" por el de tu propio negocio en Google Maps) -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.7181835695574!2d-77.01765222562076!3d-12.062900988175127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c902970e20d5%3A0x90054e1d3f17aa08!2sGaleria%20el%20Shaddai!5e0!3m2!1ses-419!2spe!4v1779319803490!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </iframe>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Tu Empresa. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
